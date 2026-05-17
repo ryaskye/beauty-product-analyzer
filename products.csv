@@ -1,0 +1,31 @@
+name,has_beeswax,has_lanolin,has_parabens,has_sulfates,has_synthetic_fragrance,has_mineral_oil,has_silicone,plant_based_oils,recycled_packaging,cruelty_free_cert,vegan,clean,eco_friendly
+Glow Face Serum,0,0,0,0,0,0,0,1,1,1,1,1,1
+Radiant Day Cream,0,0,0,0,1,0,1,1,0,1,1,0,0
+Nourish Lip Balm,1,0,0,0,0,0,0,1,0,1,0,1,0
+HydraBoost Moisturizer,0,0,0,0,0,0,0,1,1,1,1,1,1
+Classic Body Lotion,0,1,1,0,1,1,0,0,0,0,0,0,0
+Botanical Eye Cream,0,0,0,0,0,0,0,1,1,1,1,1,1
+Everyday Shampoo,0,0,1,1,1,0,0,0,0,0,1,0,0
+Gentle Cleanser,0,0,0,0,0,0,0,1,0,1,1,1,0
+EcoWash Shampoo,0,0,0,0,0,0,0,1,1,1,1,1,1
+Lush Conditioner,0,1,0,0,1,0,1,0,0,1,0,0,0
+Petal Rose Toner,0,0,0,0,0,0,0,1,1,1,1,1,1
+Velvet Foundation,0,0,0,0,1,1,1,0,0,0,1,0,0
+Mineral Sunscreen,0,0,0,0,0,0,0,1,1,1,1,1,1
+Classic Mascara,1,0,0,0,1,0,1,0,0,0,0,0,0
+Natural Deodorant,0,0,0,0,0,0,0,1,1,1,1,1,1
+Budget Body Wash,0,0,1,1,1,1,0,0,0,0,1,0,0
+Honey Lip Mask,1,0,0,0,0,0,0,1,0,1,0,1,0
+Pure Jojoba Oil,0,0,0,0,0,0,0,1,1,1,1,1,1
+Luxury Night Cream,0,1,0,0,1,1,1,0,0,1,0,0,0
+Clay Face Mask,0,0,0,0,0,0,0,1,1,1,1,1,1
+Foam Facial Wash,0,0,0,1,1,0,0,0,0,1,1,0,0
+Vitamin C Serum,0,0,0,0,0,0,0,1,1,1,1,1,1
+Heavy Hand Cream,0,1,1,0,1,1,0,0,0,0,0,0,0
+Aloe Vera Gel,0,0,0,0,0,0,0,1,1,1,1,1,1
+Tinted Moisturizer,0,0,0,0,1,0,1,1,0,1,1,0,0
+Tea Tree Toner,0,0,0,0,0,0,0,1,0,1,1,1,0
+Brightening Mask,0,0,0,0,0,0,0,1,1,1,1,1,1
+Standard Shampoo,0,0,1,1,1,0,0,0,0,0,1,0,0
+Rosehip Face Oil,0,0,0,0,0,0,0,1,1,1,1,1,1
+Matte Lipstick,1,0,0,0,1,0,0,0,0,0,0,0,0
